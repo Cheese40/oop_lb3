@@ -1,0 +1,10 @@
+.cache/
+.vscode/
+.VSCodeCounter/
+build/
+diagram/
+info/
+for_tests/
+gmon.out
+data/saves/*
+!data/saves/.gitkeep

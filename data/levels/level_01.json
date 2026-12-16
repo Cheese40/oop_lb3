@@ -1,0 +1,30 @@
+{
+  "name": "Level 1",
+  "stages": [
+    {
+      "name": "Stage 1",
+      "width": 20,
+      "height": 15,
+      "player_position": "A:0",
+      "terrain": {
+        "seed": 1,
+        "impassable_chance": 15,
+        "min_move_cost": 3,
+        "max_move_cost": 15,
+        "status_percent": 8
+      },
+      "spawns": [
+        { "type": "enemy", "position": "I:9", "level": 0 },
+        { "type": "ally", "position": "I:6", "level": 0 },
+        { "type": "ally", "position": "F:9", "level": 0 },
+        { "type": "enemy", "position": "F:6", "level": 0 },
+        { "type": "enemy", "position": "B:5", "level": 0 },
+        { "type": "ally", "position": "A:3", "level": 0 },
+        { "type": "enemy", "position": "O:9", "level": 5 },
+        { "type": "enemy_factory", "position": "M:1", "level": 0 },
+        { "type": "enemy_factory", "position": "A:8", "level": 0 },
+        { "type": "ally_factory", "position": "G:3", "level": 0 }
+      ]
+    }
+  ]
+}
