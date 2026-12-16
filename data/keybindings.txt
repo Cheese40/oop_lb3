@@ -1,0 +1,9 @@
+# Keyboard bindings for game commands.
+# Format: command = key
+# On Windows, letter keys are normalized through the system keyboard layout,
+# so w/W/ц/Ц refer to the same physical key.
+move_up = w
+move_down = s
+move_left = a
+move_right = d
+end_turn = e
